@@ -11,7 +11,7 @@
   <li><a href="%ED%98%91%EC%97%85-%EA%B7%9C%EC%B9%99">협업 규칙</a></li>
 </ul>
 
-<h3>👨‍💻 컨벤션</h3>
+<h3>👨‍💻 컨벤션들</h3>
 <ul type="square">
   <li><a href="%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98">Commits</a></li>
   <li><a href="Node.js-%EC%BB%A8%EB%B2%A4%EC%85%98">Node.js</a></li>
